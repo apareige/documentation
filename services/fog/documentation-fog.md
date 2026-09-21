@@ -139,7 +139,7 @@ Sur un autre PC, sur la page de gestion du FOG :
 - Aller dans **Image Management**
 - Créer une nouvelle image pour Windows
 
-![alt text](Image/créationd'image.png)
+![alt text](https://github.com/apareige/documentation/blob/main/services/fog/images/creation-image.png)
 
 > [!NOTE]
 > Dans la liste des Template, Windows 11 n'apparaît pas, c'est normal. Gardez Windows 10.
@@ -155,7 +155,7 @@ Sur un autre PC, sur la page de gestion du FOG :
    - Remplacer `fog.company.com` par l'IP de votre FOG
    - Cliquer sur **Next** et l'installation est finie
 
-![alt text](Image/fogclient.png)
+![Image/fogclient.png](https://github.com/apareige/documentation/blob/main/services/fog/images/fogclient.png)
 
 ### 3. Approuver la machine dans FOG
 
